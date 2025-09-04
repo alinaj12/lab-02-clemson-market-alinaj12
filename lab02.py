@@ -26,6 +26,7 @@ total_bananas = lbs_bananas * 2.73
 # Calculate total before tax and output
 subtotal_cost = total_chips + total_sandwiches + total_bananas
 
+
 # output total before tax in dollars
 print(f"Your total before tax is ${subtotal_cost:.2f}.")
 
